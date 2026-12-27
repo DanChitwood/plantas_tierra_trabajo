@@ -1,0 +1,67 @@
+language,layer,layer_prefix,layer_order,raw_label,pct_rounded,display_label,weighted_estimate,layer_share_pct,hex_color,ribbon_rgba,is_included
+en,Layer 1: Demographics & Status,L1:,1,Non-Indigenous Male (Documented),41,"Non-Indigenous Male (Documented, 41%)",4984.7541,41.4835,#b8e186,"rgba(184, 225, 134, 0.4)",True
+en,Layer 1: Demographics & Status,L1:,2,Non-Indigenous Male (Undocumented),22,"Non-Indigenous Male (Undocumented, 22%)",2648.5178,22.0412,#4dac26,"rgba(77, 172, 38, 0.4)",True
+en,Layer 1: Demographics & Status,L1:,3,Non-Indigenous Female (Documented),17,"Non-Indigenous Female (Documented, 17%)",2035.1133,16.9364,#b2abd2,"rgba(178, 171, 210, 0.4)",True
+en,Layer 1: Demographics & Status,L1:,4,Non-Indigenous Female (Undocumented),12,"Non-Indigenous Female (Undocumented, 12%)",1391.4446,11.5797,#5e3c99,"rgba(94, 60, 153, 0.4)",True
+en,Layer 1: Demographics & Status,L1:,5,Indigenous Male (Documented),1,"Indigenous Male (Documented, 1%)",74.1234,0.6169,#f1b6da,"rgba(241, 182, 218, 0.4)",True
+en,Layer 1: Demographics & Status,L1:,6,Indigenous Male (Undocumented),4,"Indigenous Male (Undocumented, 4%)",475.7332,3.9591,#d01c8b,"rgba(208, 28, 139, 0.4)",True
+en,Layer 1: Demographics & Status,L1:,7,Indigenous Female (Documented),0,"Indigenous Female (Documented, 0%)",35.3776,0.2944,#fdb863,"rgba(253, 184, 99, 0.4)",True
+en,Layer 1: Demographics & Status,L1:,8,Indigenous Female (Undocumented),3,"Indigenous Female (Undocumented, 3%)",371.1618,3.0888,#e66101,"rgba(230, 97, 1, 0.4)",True
+en,Layer 2: Country / Origin,L2:,1,Mexico,63,Mexico (63%),15073.6529,62.7221,#e7298a,"rgba(231, 41, 138, 0.4)",True
+en,Layer 2: Country / Origin,L2:,2,"Other, including USA",33,"Other, including USA (33%)",7855.9752,32.689,#b3b3b3,"rgba(179, 179, 179, 0.4)",True
+en,Layer 2: Country / Origin,L2:,3,Guatemala,2,Guatemala (2%),447.5369,1.8622,#1b9e77,"rgba(27, 158, 119, 0.4)",True
+en,Layer 2: Country / Origin,L2:,4,El Salvador,2,El Salvador (2%),410.3925,1.7077,#d95f02,"rgba(217, 95, 2, 0.4)",True
+en,Layer 2: Country / Origin,L2:,5,Honduras,1,Honduras (1%),155.1274,0.6455,#7570b3,"rgba(117, 112, 179, 0.4)",True
+en,Layer 2: Country / Origin,L2:,6,Puerto Rico,0,Puerto Rico (0%),68.4205,0.2847,#66a61e,"rgba(102, 166, 30, 0.4)",True
+en,Layer 2: Country / Origin,L2:,7,Haiti,0,Haiti (0%),21.3463,0.0888,#e6ab02,"rgba(230, 171, 2, 0.4)",True
+en,Layer 3: Mexican State,L3:,1,Not applicable (non-Mexico),37,Not applicable (non-Mexico) (37%),8958.7988,37.2779,#b3b3b3,"rgba(179, 179, 179, 0.4)",True
+en,Layer 3: Mexican State,L3:,2,Michoacán de Ocampo,14,Michoacán de Ocampo (14%),3396.2917,14.1321,#fb8072,"rgba(251, 128, 114, 0.4)",True
+en,Layer 3: Mexican State,L3:,3,Other Mexican States,14,Other Mexican States (14%),3379.8379,14.0636,#d9d9d9,"rgba(217, 217, 217, 0.4)",True
+en,Layer 3: Mexican State,L3:,4,Guanajuato,8,Guanajuato (8%),1888.8939,7.8598,#80b1d3,"rgba(128, 177, 211, 0.4)",True
+en,Layer 3: Mexican State,L3:,5,Oaxaca,7,Oaxaca (7%),1790.676,7.4511,#fdb462,"rgba(253, 180, 98, 0.4)",True
+en,Layer 3: Mexican State,L3:,6,Jalisco,5,Jalisco (5%),1274.3654,5.3027,#b3de69,"rgba(179, 222, 105, 0.4)",True
+en,Layer 3: Mexican State,L3:,7,Guerrero,4,Guerrero (4%),1000.8768,4.1647,#bc80bd,"rgba(188, 128, 189, 0.4)",True
+en,Layer 3: Mexican State,L3:,8,Baja California,3,Baja California (3%),824.88,3.4324,#8dd3c7,"rgba(141, 211, 199, 0.4)",True
+en,Layer 3: Mexican State,L3:,9,Hidalgo,2,Hidalgo (2%),480.0846,1.9977,#ffffb3,"rgba(255, 255, 179, 0.4)",True
+en,Layer 3: Mexican State,L3:,10,Veracruz de Ignacio de la Llave,2,Veracruz de Ignacio de la Llave (2%),370.8641,1.5432,#bebada,"rgba(190, 186, 218, 0.4)",True
+en,Layer 3: Mexican State,L3:,11,Sinaloa,1,Sinaloa (1%),346.4039,1.4414,#fccde5,"rgba(252, 205, 229, 0.4)",True
+en,Layer 3: Mexican State,L3:,12,Chiapas,1,Chiapas (1%),320.4789,1.3335,#ccebc5,"rgba(204, 235, 197, 0.4)",True
+en,Layer 4: U.S. Region,L4:,1,California,44,California (44%),5234.3741,43.5609,#66c2a5,"rgba(102, 194, 165, 0.4)",True
+en,Layer 4: U.S. Region,L4:,2,Northwest,16,Northwest (16%),1888.2363,15.7141,#fc8d62,"rgba(252, 141, 98, 0.4)",True
+en,Layer 4: U.S. Region,L4:,3,Midwest,13,Midwest (13%),1576.893,13.123,#8da0cb,"rgba(141, 160, 203, 0.4)",True
+en,Layer 4: U.S. Region,L4:,4,East,11,East (11%),1325.5653,11.0315,#e78ac3,"rgba(231, 138, 195, 0.4)",True
+en,Layer 4: U.S. Region,L4:,5,Southeast,11,Southeast (11%),1265.5036,10.5316,#a6d854,"rgba(166, 216, 84, 0.4)",True
+en,Layer 4: U.S. Region,L4:,6,Southwest,6,Southwest (6%),725.6534,6.0389,#ffd92f,"rgba(255, 217, 47, 0.4)",True
+es,Capa 1: Demografía y estatus,L1:,1,Non-Indigenous Male (Documented),41,"Hombre no indígena (Documentado, 41%)",4984.7541,41.4835,#b8e186,"rgba(184, 225, 134, 0.4)",True
+es,Capa 1: Demografía y estatus,L1:,2,Non-Indigenous Male (Undocumented),22,"Hombre no indígena (Indocumentado, 22%)",2648.5178,22.0412,#4dac26,"rgba(77, 172, 38, 0.4)",True
+es,Capa 1: Demografía y estatus,L1:,3,Non-Indigenous Female (Documented),17,"Mujer no indígena (Documentado, 17%)",2035.1133,16.9364,#b2abd2,"rgba(178, 171, 210, 0.4)",True
+es,Capa 1: Demografía y estatus,L1:,4,Non-Indigenous Female (Undocumented),12,"Mujer no indígena (Indocumentado, 12%)",1391.4446,11.5797,#5e3c99,"rgba(94, 60, 153, 0.4)",True
+es,Capa 1: Demografía y estatus,L1:,5,Indigenous Male (Documented),1,"Hombre indígena (Documentado, 1%)",74.1234,0.6169,#f1b6da,"rgba(241, 182, 218, 0.4)",True
+es,Capa 1: Demografía y estatus,L1:,6,Indigenous Male (Undocumented),4,"Hombre indígena (Indocumentado, 4%)",475.7332,3.9591,#d01c8b,"rgba(208, 28, 139, 0.4)",True
+es,Capa 1: Demografía y estatus,L1:,7,Indigenous Female (Documented),0,"Mujer indígena (Documentado, 0%)",35.3776,0.2944,#fdb863,"rgba(253, 184, 99, 0.4)",True
+es,Capa 1: Demografía y estatus,L1:,8,Indigenous Female (Undocumented),3,"Mujer indígena (Indocumentado, 3%)",371.1618,3.0888,#e66101,"rgba(230, 97, 1, 0.4)",True
+es,Capa 2: País / origen,L2:,1,Mexico,63,Mexico (63%),15073.6529,62.7221,#e7298a,"rgba(231, 41, 138, 0.4)",True
+es,Capa 2: País / origen,L2:,2,"Other, including USA",33,"Otro, incluido EE. UU. (33%)",7855.9752,32.689,#b3b3b3,"rgba(179, 179, 179, 0.4)",True
+es,Capa 2: País / origen,L2:,3,Guatemala,2,Guatemala (2%),447.5369,1.8622,#1b9e77,"rgba(27, 158, 119, 0.4)",True
+es,Capa 2: País / origen,L2:,4,El Salvador,2,El Salvador (2%),410.3925,1.7077,#d95f02,"rgba(217, 95, 2, 0.4)",True
+es,Capa 2: País / origen,L2:,5,Honduras,1,Honduras (1%),155.1274,0.6455,#7570b3,"rgba(117, 112, 179, 0.4)",True
+es,Capa 2: País / origen,L2:,6,Puerto Rico,0,Puerto Rico (0%),68.4205,0.2847,#66a61e,"rgba(102, 166, 30, 0.4)",True
+es,Capa 2: País / origen,L2:,7,Haiti,0,Haiti (0%),21.3463,0.0888,#e6ab02,"rgba(230, 171, 2, 0.4)",True
+es,Capa 3: Estado de México,L3:,1,Not applicable (non-Mexico),37,No aplica (no México) (37%),8958.7988,37.2779,#b3b3b3,"rgba(179, 179, 179, 0.4)",True
+es,Capa 3: Estado de México,L3:,2,Michoacán de Ocampo,14,Michoacán de Ocampo (14%),3396.2917,14.1321,#fb8072,"rgba(251, 128, 114, 0.4)",True
+es,Capa 3: Estado de México,L3:,3,Other Mexican States,14,Otros estados de México (14%),3379.8379,14.0636,#d9d9d9,"rgba(217, 217, 217, 0.4)",True
+es,Capa 3: Estado de México,L3:,4,Guanajuato,8,Guanajuato (8%),1888.8939,7.8598,#80b1d3,"rgba(128, 177, 211, 0.4)",True
+es,Capa 3: Estado de México,L3:,5,Oaxaca,7,Oaxaca (7%),1790.676,7.4511,#fdb462,"rgba(253, 180, 98, 0.4)",True
+es,Capa 3: Estado de México,L3:,6,Jalisco,5,Jalisco (5%),1274.3654,5.3027,#b3de69,"rgba(179, 222, 105, 0.4)",True
+es,Capa 3: Estado de México,L3:,7,Guerrero,4,Guerrero (4%),1000.8768,4.1647,#bc80bd,"rgba(188, 128, 189, 0.4)",True
+es,Capa 3: Estado de México,L3:,8,Baja California,3,Baja California (3%),824.88,3.4324,#8dd3c7,"rgba(141, 211, 199, 0.4)",True
+es,Capa 3: Estado de México,L3:,9,Hidalgo,2,Hidalgo (2%),480.0846,1.9977,#ffffb3,"rgba(255, 255, 179, 0.4)",True
+es,Capa 3: Estado de México,L3:,10,Veracruz de Ignacio de la Llave,2,Veracruz de Ignacio de la Llave (2%),370.8641,1.5432,#bebada,"rgba(190, 186, 218, 0.4)",True
+es,Capa 3: Estado de México,L3:,11,Sinaloa,1,Sinaloa (1%),346.4039,1.4414,#fccde5,"rgba(252, 205, 229, 0.4)",True
+es,Capa 3: Estado de México,L3:,12,Chiapas,1,Chiapas (1%),320.4789,1.3335,#ccebc5,"rgba(204, 235, 197, 0.4)",True
+es,Capa 4: Región de EE. UU.,L4:,1,California,44,California (44%),5234.3741,43.5609,#66c2a5,"rgba(102, 194, 165, 0.4)",True
+es,Capa 4: Región de EE. UU.,L4:,2,Northwest,16,Noroeste (16%),1888.2363,15.7141,#fc8d62,"rgba(252, 141, 98, 0.4)",True
+es,Capa 4: Región de EE. UU.,L4:,3,Midwest,13,Medio Oeste (13%),1576.893,13.123,#8da0cb,"rgba(141, 160, 203, 0.4)",True
+es,Capa 4: Región de EE. UU.,L4:,4,East,11,Este (11%),1325.5653,11.0315,#e78ac3,"rgba(231, 138, 195, 0.4)",True
+es,Capa 4: Región de EE. UU.,L4:,5,Southeast,11,Sureste (11%),1265.5036,10.5316,#a6d854,"rgba(166, 216, 84, 0.4)",True
+es,Capa 4: Región de EE. UU.,L4:,6,Southwest,6,Suroeste (6%),725.6534,6.0389,#ffd92f,"rgba(255, 217, 47, 0.4)",True

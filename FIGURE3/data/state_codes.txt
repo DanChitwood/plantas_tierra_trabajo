@@ -1,0 +1,86 @@
+01 California 
+02 Texas 
+03 Illinois 
+04 Arizona 
+05 Nueva York 
+06 Florida 
+07 Alabama 
+08 Alaska 
+09 Arkansas 
+10 Carolina del Norte 
+11 Carolina del Sur 
+12 Colorado 
+13 Connecticut 
+14 Dakota del Norte 
+15 Dakota del sur 
+16 Delaware 
+17 Georgia 
+18 Hawaii 
+19 Idaho 
+20 Indiana 
+21 Iowa 
+22 Kansas 
+23 Kentucky 
+24 Louisiana 
+26 Maryland 
+27 Massachusetts 
+28 Michigan 
+29 Minnesota 
+30 Mississippi 
+31 Missouri 
+32 Montana 
+33 Nebraska
+34 Nevada
+36 New Jersey
+37 Nuevo Mexico
+38 Ohio
+39 Oklahoma
+40 Oregon
+41 Pennsylvania
+42 Rhode Island
+43 Tennessee
+44 Utah
+45 Vermont
+46 Virginia
+48 Washington
+49 Wisconsin
+50 Wyoming
+99 Estado de EUA no especificado
+
+
+
+
+001 Aguascalientes 
+002 Baja California 
+003 Baja California Sur 
+004 Campeche 
+005 Coahuila de Zaragoza 
+006 Colima 
+007 Chiapas 
+008 Chihuahua 
+009 Ciudad de México 
+010 Durango 
+011 Guanajuato 
+012 Guerrero 
+013 Hidalgo 
+014 Jalisco 
+015 Estado de México 
+016 Michoacán de Ocampo 
+017 Morelos 
+018 Nayarit 
+019 Nuevo León 
+020 Oaxaca 
+021 Puebla 
+022 Querétaro 
+023 Quintana Roo 
+024 San Luis Potosí 
+025 Sinaloa 
+026 Sonora 
+027 Tabasco 
+028 Tamaulipas 
+029 Tlaxcala 
+030 Veracruz de Ignacio de la Llave
+031 Yucatán
+032 Zacatecas
+997 or 999? Entidad federativa no especificada
+

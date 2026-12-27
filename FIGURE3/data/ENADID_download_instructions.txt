@@ -1,0 +1,11 @@
+https://www.inegi.org.mx/programas/enadid/2023/#microdatos
+
+Select "Microdatos" tab
+
+Select CSV of "Base de dates" to download
+
+Download "base_datos_enadid23_csv.zip"
+
+Unzip. Datasets are included as CSVs in the folder.
+
+Metadata is included in "Descriptor de archivos (FD)". Downloads as "fd_enadid23.xlsx".

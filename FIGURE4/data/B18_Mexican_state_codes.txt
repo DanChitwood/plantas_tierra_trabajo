@@ -1,0 +1,49 @@
+B18
+20: Aguascalientes 
+21: Baja California 
+22: Campeche 
+23: Chiapas 
+24: Chihuahua 
+25: Coahuila de Zaragoza 
+26: Colima 
+27: Ciudad de México 
+28: Durango 
+29: Estado de México 
+30: Guanajuato 
+31: Guerrero 
+32: Hidalgo 
+33: Jalisco 
+34: Michoacán de Ocampo 
+35: Morelos 
+36: Nayarit 
+37: Nuevo León 
+38: Oaxaca 
+39: Puebla 
+40: Querétaro 
+41: Quintana Roo 
+42: San Luis Potosí 
+43: Sinaloa 
+44: Sonora 
+45: Tabasco 
+46: Tamaulipas 
+47: Tlaxcala 
+48: Veracruz de Ignacio de la Llave
+49: Yucatán
+50: Zacatecas
+
+
+CURRSTAT
+1: Citizen
+2: Green_card
+3: Other_work_authorization
+4: Unauthorized
+
+
+B17:
+3: Mexico
+10: Guatemala
+11: El Salvador
+2: Puerto Rico
+14: Honduras
+19: Philippines
+15: Haiti

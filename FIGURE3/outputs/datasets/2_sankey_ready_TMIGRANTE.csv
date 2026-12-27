@@ -1,0 +1,929 @@
+mex_origin,init_us_state,sankey_current_state,ret_status,weighted_migrant_estimate
+Guanajuato,Texas,Texas,No,22018
+Oaxaca,California,California,No,20037
+Michoacán de Ocampo,California,California,No,19513
+Veracruz de Ignacio de la Llave,Texas,Texas,No,17145
+San Luis Potosí,Texas,Texas,No,17112
+Guerrero,California,California,No,17061
+Jalisco,California,California,No,16551
+Baja California,California,California,No,14695
+Veracruz de Ignacio de la Llave,California,California,No,14025
+Puebla,California,California,No,13703
+Guanajuato,California,California,No,12476
+Tamaulipas,Texas,Texas,No,12123
+Sinaloa,California,California,No,11756
+Chiapas,California,California,No,11365
+Zacatecas,Texas,Texas,No,9628
+Puebla,New York,New York,No,9557
+Sonora,Arizona,Arizona,No,9302
+Chiapas,Florida,Florida,No,9182
+Chihuahua,Texas,Texas,No,7741
+Nuevo León,Texas,Mexico,Yes,7660
+Veracruz de Ignacio de la Llave,Oregon,Oregon,No,7434
+Baja California,California,Mexico,Yes,7361
+Estado de México,California,California,No,7253
+Durango,Texas,Texas,No,6590
+Hidalgo,California,California,No,6418
+Guerrero,Texas,Texas,No,6410
+Veracruz de Ignacio de la Llave,Florida,Florida,No,6371
+Jalisco,Texas,Texas,No,6235
+Jalisco,Washington,Washington,No,6115
+Jalisco,California,Mexico,Yes,6048
+Nuevo León,Texas,Texas,No,6011
+Coahuila de Zaragoza,Texas,Texas,No,5999
+Querétaro,Texas,Texas,No,5689
+Michoacán de Ocampo,Illinois,Illinois,No,5665
+Michoacán de Ocampo,Oregon,Oregon,No,5597
+Veracruz de Ignacio de la Llave,Florida,Mexico,Yes,5533
+Zacatecas,Colorado,Colorado,No,5409
+Querétaro,California,California,No,5383
+Michoacán de Ocampo,Georgia,Georgia,No,5355
+Veracruz de Ignacio de la Llave,South Carolina,South Carolina,No,5020
+Guanajuato,Florida,Florida,No,4951
+Chiapas,Texas,Texas,No,4816
+Zacatecas,California,California,No,4479
+Sinaloa,California,Mexico,Yes,4462
+Hidalgo,Texas,Texas,No,4446
+Michoacán de Ocampo,California,Mexico,Yes,4343
+Hidalgo,Florida,Florida,No,4317
+Michoacán de Ocampo,Washington,Washington,No,4312
+Coahuila de Zaragoza,Texas,Mexico,Yes,4289
+Oaxaca,Florida,Florida,No,4233
+Michoacán de Ocampo,Pennsylvania,Pennsylvania,No,4205
+Guanajuato,Texas,Mexico,Yes,4174
+Guanajuato,Illinois,Illinois,No,4124
+Guanajuato,Florida,Mexico,Yes,4100
+Guanajuato,North Carolina,North Carolina,No,4083
+Tamaulipas,Texas,Mexico,Yes,3944
+San Luis Potosí,Texas,Mexico,Yes,3832
+Estado de México,New York,New York,No,3804
+Nayarit,California,California,No,3734
+Veracruz de Ignacio de la Llave,Michigan,Michigan,No,3721
+Guanajuato,Arizona,Arizona,No,3532
+Sonora,California,Mexico,Yes,3433
+Michoacán de Ocampo,Texas,Texas,No,3428
+Chihuahua,New Mexico,New Mexico,No,3405
+Estado de México,California,Mexico,Yes,3391
+Oaxaca,Texas,Texas,No,3390
+Veracruz de Ignacio de la Llave,Wisconsin,Wisconsin,No,3334
+Puebla,Texas,Texas,No,3299
+Sonora,Arizona,Mexico,Yes,3293
+Oaxaca,North Carolina,North Carolina,No,3209
+Veracruz de Ignacio de la Llave,California,Mexico,Yes,3142
+Sinaloa,Arizona,Arizona,No,3038
+Guerrero,Illinois,Illinois,No,2993
+Sonora,California,California,No,2968
+Aguascalientes,California,California,No,2963
+Oaxaca,Oregon,Oregon,No,2953
+Ciudad de México,California,Mexico,Yes,2912
+Oaxaca,Tennessee,Tennessee,No,2885
+Oaxaca,Washington,Washington,No,2845
+Chihuahua,Texas,Mexico,Yes,2841
+Jalisco,Washington,Mexico,Yes,2838
+Guerrero,South Carolina,South Carolina,No,2792
+Veracruz de Ignacio de la Llave,Georgia,Georgia,No,2782
+Querétaro,Florida,Florida,No,2748
+Oaxaca,New Jersey,New Jersey,No,2704
+Guerrero,California,Mexico,Yes,2659
+Guerrero,Oklahoma,Oklahoma,No,2642
+Hidalgo,Texas,Mexico,Yes,2577
+Morelos,California,California,No,2571
+Oaxaca,California,Mexico,Yes,2560
+Tamaulipas,Washington,Washington,No,2541
+Veracruz de Ignacio de la Llave,Texas,Mexico,Yes,2540
+Ciudad de México,California,California,No,2535
+Chiapas,New York,New York,No,2527
+Chihuahua,Oklahoma,Oklahoma,No,2513
+Chiapas,Georgia,Georgia,No,2483
+Jalisco,Tennessee,Tennessee,No,2404
+Guerrero,Georgia,Georgia,No,2389
+Durango,California,California,No,2378
+Oaxaca,New York,New York,No,2339
+Hidalgo,North Carolina,North Carolina,No,2329
+Chiapas,Indiana,Indiana,No,2318
+Guerrero,Florida,Florida,No,2287
+Estado de México,Washington,Washington,No,2287
+Puebla,Illinois,Illinois,No,2245
+Oaxaca,Illinois,Illinois,No,2214
+Guerrero,New York,New York,No,2214
+Guerrero,North Carolina,North Carolina,No,2211
+Guanajuato,Ohio,Ohio,No,2188
+Puebla,California,Mexico,Yes,2180
+Querétaro,North Carolina,North Carolina,No,2176
+Ciudad de México,Texas,Texas,No,2153
+Hidalgo,Florida,Mexico,Yes,2146
+Puebla,Florida,Florida,No,2078
+Zacatecas,Texas,Mexico,Yes,2077
+San Luis Potosí,Georgia,Georgia,No,2074
+Querétaro,South Carolina,South Carolina,No,2071
+Guanajuato,Tennessee,Tennessee,No,2051
+Chihuahua,California,California,No,2038
+Michoacán de Ocampo,Nevada,Nevada,No,2038
+Oaxaca,Virginia,Virginia,No,2034
+Nayarit,Kentucky,Kentucky,No,2026
+Durango,Texas,Mexico,Yes,2025
+San Luis Potosí,North Carolina,North Carolina,No,1993
+Nuevo León,Florida,Florida,No,1988
+Chihuahua,Colorado,Colorado,No,1987
+Guanajuato,Georgia,Georgia,No,1981
+Nayarit,California,Mexico,Yes,1958
+Guanajuato,Oregon,Oregon,No,1937
+Puebla,North Carolina,North Carolina,No,1929
+Guerrero,Washington,Washington,No,1911
+Oaxaca,Kentucky,Kentucky,No,1893
+Colima,Washington,Washington,No,1871
+Chiapas,Illinois,Illinois,No,1866
+Estado de México,Indiana,Indiana,No,1844
+Puebla,Texas,Mexico,Yes,1823
+Chiapas,Pennsylvania,Pennsylvania,No,1819
+Chiapas,Alabama,Alabama,No,1788
+Chiapas,Ohio,Ohio,No,1774
+Michoacán de Ocampo,Utah,Utah,No,1741
+Aguascalientes,Colorado,Colorado,No,1737
+Ciudad de México,Colorado,Mexico,Yes,1736
+Querétaro,Florida,Mexico,Yes,1638
+Estado de México,Colorado,Colorado,No,1630
+Guanajuato,Michigan,Michigan,No,1628
+Durango,Colorado,Colorado,No,1617
+Colima,California,California,No,1617
+Estado de México,Texas,Mexico,Yes,1603
+Guanajuato,Ohio,Mexico,Yes,1602
+Veracruz de Ignacio de la Llave,Illinois,Illinois,No,1584
+Tamaulipas,Florida,Mexico,Yes,1579
+Sonora,Texas,Texas,No,1575
+Veracruz de Ignacio de la Llave,Washington,Washington,No,1570
+Guanajuato,Illinois,Mexico,Yes,1537
+Estado de México,New York,California,No,1523
+Oaxaca,South Carolina,South Carolina,No,1508
+Veracruz de Ignacio de la Llave,New York,Mexico,Yes,1476
+Veracruz de Ignacio de la Llave,Louisiana,Louisiana,No,1471
+Guerrero,Minnesota,Minnesota,No,1468
+Querétaro,Georgia,Georgia,No,1465
+Guerrero,Pennsylvania,Pennsylvania,No,1438
+Tamaulipas,Florida,Florida,No,1429
+Nuevo León,California,California,No,1417
+Guanajuato,New York,New York,No,1404
+Guanajuato,California,Mexico,Yes,1398
+Veracruz de Ignacio de la Llave,South Carolina,Mexico,Yes,1376
+Jalisco,Florida,Mexico,Yes,1375
+Chiapas,South Carolina,South Carolina,No,1364
+Zacatecas,Tennessee,Mexico,Yes,1361
+Jalisco,Montana,Montana,No,1348
+Michoacán de Ocampo,Florida,Florida,No,1347
+Oaxaca,Oklahoma,Oklahoma,No,1343
+Chiapas,North Carolina,Mexico,Yes,1341
+Estado de México,Texas,Texas,No,1329
+Chiapas,North Carolina,North Carolina,No,1323
+Nayarit,Washington,Washington,No,1320
+Tabasco,California,California,No,1306
+Sinaloa,North Carolina,North Carolina,No,1298
+Michoacán de Ocampo,Arizona,Arizona,No,1293
+Jalisco,Nevada,Nevada,No,1292
+Jalisco,Oklahoma,Mexico,Yes,1290
+Michoacán de Ocampo,Tennessee,Tennessee,No,1272
+Querétaro,Arkansas,Arkansas,No,1263
+Oaxaca,Missouri,Missouri,No,1263
+Hidalgo,Oregon,Oregon,No,1259
+Querétaro,Alabama,Alabama,No,1258
+Sinaloa,Arizona,Mexico,Yes,1258
+San Luis Potosí,Florida,Florida,No,1246
+Veracruz de Ignacio de la Llave,North Carolina,Mexico,Yes,1245
+Hidalgo,Georgia,Georgia,No,1241
+Guerrero,Texas,Mexico,Yes,1229
+Guerrero,Tennessee,Tennessee,No,1228
+Aguascalientes,Texas,Texas,No,1224
+Oaxaca,Washington,Mexico,Yes,1224
+Durango,Washington,Washington,No,1221
+Tabasco,Texas,Texas,No,1216
+San Luis Potosí,Virginia,Virginia,No,1216
+Oaxaca,Wisconsin,Wisconsin,No,1207
+Zacatecas,Tennessee,Tennessee,No,1197
+Hidalgo,Michigan,Michigan,No,1196
+Oaxaca,Florida,Mexico,Yes,1191
+Puebla,South Carolina,South Carolina,No,1182
+Chihuahua,Arizona,Arizona,No,1181
+Oaxaca,Virginia,Mexico,Yes,1176
+Guanajuato,Utah,Utah,No,1168
+Michoacán de Ocampo,Minnesota,Minnesota,No,1161
+Aguascalientes,Illinois,Illinois,No,1160
+Chiapas,California,Texas,No,1152
+Oaxaca,Michigan,Michigan,No,1151
+Coahuila de Zaragoza,California,California,No,1150
+Guanajuato,Minnesota,Minnesota,No,1150
+Chiapas,Arizona,Arizona,No,1144
+Hidalgo,Colorado,Colorado,No,1137
+Yucatán,California,California,No,1126
+Hidalgo,New York,New York,No,1119
+Jalisco,Texas,Mexico,Yes,1112
+Guanajuato,Washington,Washington,No,1100
+Guerrero,Indiana,Indiana,No,1096
+Morelos,Georgia,Georgia,No,1095
+Tamaulipas,North Carolina,North Carolina,No,1089
+Querétaro,Texas,Mexico,Yes,1086
+Zacatecas,Michigan,Michigan,No,1081
+Ciudad de México,Maryland,Maryland,No,1073
+Nuevo León,Illinois,Mexico,Yes,1072
+Ciudad de México,Texas,California,No,1068
+Zacatecas,Washington,Washington,No,1063
+Sinaloa,Utah,Utah,No,1060
+Baja California,Arizona,Mexico,Yes,1050
+Chiapas,Indiana,Mexico,Yes,1036
+Zacatecas,Nebraska,Nebraska,No,1036
+Sinaloa,Texas,Texas,No,1023
+Oaxaca,Alabama,Alabama,No,1016
+Baja California Sur,California,California,No,1012
+Durango,Illinois,Illinois,No,1010
+Guerrero,Arizona,Arizona,No,1000
+Guerrero,California,Georgia,No,998
+Michoacán de Ocampo,North Carolina,North Carolina,No,996
+Durango,Kansas,Kansas,No,994
+Sonora,Alaska,Alaska,No,976
+Jalisco,Arizona,Arizona,No,963
+Oaxaca,Arizona,Arizona,No,960
+Tamaulipas,Georgia,Mexico,Yes,952
+Chiapas,California,Mexico,Yes,951
+Ciudad de México,Connecticut,Mexico,Yes,951
+Tlaxcala,California,California,No,943
+Puebla,Arizona,Mexico,Yes,942
+Campeche,California,California,No,942
+Nuevo León,Washington,Mexico,Yes,939
+Querétaro,Michigan,Michigan,No,935
+Jalisco,Florida,Virginia,No,934
+Durango,Illinois,Mexico,Yes,928
+Ciudad de México,Texas,Mexico,Yes,915
+San Luis Potosí,Georgia,Mexico,Yes,914
+Ciudad de México,Florida,Florida,No,911
+Hidalgo,Nevada,Nevada,No,902
+Ciudad de México,Illinois,Mexico,Yes,894
+San Luis Potosí,Tennessee,Tennessee,No,893
+Jalisco,Texas,California,No,892
+Tamaulipas,California,California,No,882
+Zacatecas,California,Mexico,Yes,878
+Durango,California,Mexico,Yes,860
+Ciudad de México,Utah,Mexico,Yes,845
+Veracruz de Ignacio de la Llave,North Carolina,North Carolina,No,844
+Chiapas,Maryland,Maryland,No,836
+Baja California,Michigan,Mexico,Yes,832
+Zacatecas,North Carolina,North Carolina,No,831
+Ciudad de México,New York,Mexico,Yes,830
+Michoacán de Ocampo,Arizona,Mexico,Yes,826
+Nuevo León,North Dakota,Georgia,No,825
+San Luis Potosí,California,California,No,821
+San Luis Potosí,Illinois,Mexico,Yes,821
+Baja California,Colorado,Colorado,No,819
+Veracruz de Ignacio de la Llave,Ohio,Ohio,No,816
+Veracruz de Ignacio de la Llave,New York,New York,No,816
+Quintana Roo,Texas,Mexico,Yes,814
+Querétaro,Colorado,Colorado,No,813
+Ciudad de México,New Jersey,Mexico,Yes,810
+Chihuahua,Washington,Mexico,Yes,808
+Chihuahua,Colorado,California,No,808
+Oaxaca,Maryland,Maryland,No,806
+Veracruz de Ignacio de la Llave,Kentucky,Ohio,No,804
+Jalisco,Oregon,Oregon,No,801
+Michoacán de Ocampo,Louisiana,Ohio,No,800
+Michoacán de Ocampo,Wisconsin,Wisconsin,No,792
+Ciudad de México,Washington,Washington,No,791
+Morelos,Texas,Texas,No,786
+Jalisco,Wyoming,Wyoming,No,784
+Jalisco,Florida,Florida,No,775
+Durango,Michigan,Michigan,No,771
+Puebla,Georgia,Mexico,Yes,767
+Puebla,Florida,North Carolina,No,767
+Oaxaca,Idaho,Idaho,No,764
+Zacatecas,Arizona,Arizona,No,763
+Chihuahua,California,Mexico,Yes,753
+Morelos,New York,New York,No,747
+Veracruz de Ignacio de la Llave,Arizona,Arizona,No,747
+Zacatecas,Utah,Utah,No,747
+Veracruz de Ignacio de la Llave,Indiana,Indiana,No,738
+Jalisco,Minnesota,Minnesota,No,734
+Zacatecas,Colorado,Mexico,Yes,734
+Michoacán de Ocampo,Virginia,Virginia,No,731
+Sonora,Nevada,Mexico,Yes,730
+Sonora,Colorado,Colorado,No,729
+Guerrero,New Jersey,New Jersey,No,727
+San Luis Potosí,Louisiana,Louisiana,No,727
+Sinaloa,Illinois,Illinois,No,724
+Sinaloa,Louisiana,Mexico,Yes,722
+Oaxaca,Georgia,Georgia,No,715
+Morelos,California,Mexico,Yes,715
+Chihuahua,Arizona,Mexico,Yes,714
+Jalisco,Nebraska,Nebraska,No,714
+San Luis Potosí,Arkansas,Arkansas,No,709
+Veracruz de Ignacio de la Llave,Michigan,Mexico,Yes,706
+Tamaulipas,Ohio,Mexico,Yes,702
+Sonora,Michigan,Mexico,Yes,701
+Durango,Louisiana,Louisiana,No,695
+Querétaro,Washington,Washington,No,693
+Guerrero,Georgia,Mexico,Yes,690
+Nayarit,Kentucky,Mexico,Yes,689
+Oaxaca,Colorado,Colorado,No,682
+Sonora,New York,New York,No,677
+Zacatecas,Georgia,Georgia,No,676
+Guerrero,Michigan,Michigan,No,674
+Veracruz de Ignacio de la Llave,Nebraska,Nebraska,No,671
+Aguascalientes,Oklahoma,Oklahoma,No,669
+Jalisco,Colorado,Mexico,Yes,667
+Baja California,Texas,Texas,No,665
+Oaxaca,Virginia,North Carolina,No,663
+Hidalgo,North Carolina,Mexico,Yes,661
+Veracruz de Ignacio de la Llave,Delaware,Delaware,No,658
+Jalisco,Kansas,Kansas,No,656
+Hidalgo,Alabama,Alabama,No,649
+Durango,Ohio,Mexico,Yes,645
+Puebla,Maryland,Maryland,No,644
+Sinaloa,Oklahoma,Nevada,No,644
+Guerrero,Nevada,Nevada,No,643
+Morelos,Virginia,Virginia,No,640
+Tamaulipas,Washington,Mexico,Yes,640
+Aguascalientes,Indiana,Indiana,No,639
+Veracruz de Ignacio de la Llave,Oklahoma,Oklahoma,No,634
+Ciudad de México,Massachusetts,Mexico,Yes,632
+Nuevo León,Arizona,Arizona,No,630
+Tamaulipas,Iowa,Mexico,Yes,628
+San Luis Potosí,Illinois,Illinois,No,626
+Chihuahua,Colorado,Mexico,Yes,624
+Chiapas,Ohio,Oregon,No,623
+Jalisco,Iowa,Iowa,No,620
+Jalisco,Colorado,Colorado,No,618
+Nuevo León,Virginia,Mexico,Yes,616
+Oaxaca,New York,Mexico,Yes,615
+Puebla,New Jersey,New Jersey,No,614
+Guanajuato,North Carolina,Mexico,Yes,609
+Hidalgo,Michigan,Mexico,Yes,603
+Guerrero,Alabama,Alabama,No,596
+Hidalgo,Utah,Utah,No,595
+Jalisco,Georgia,Mexico,Yes,595
+Nuevo León,Louisiana,Mexico,Yes,594
+Guanajuato,Kansas,Kansas,No,593
+Veracruz de Ignacio de la Llave,Alabama,Alabama,No,587
+Querétaro,California,Mexico,Yes,585
+Nuevo León,South Carolina,Mexico,Yes,580
+Guanajuato,Idaho,Idaho,No,575
+Michoacán de Ocampo,California,Washington,No,574
+Guanajuato,Oklahoma,Oklahoma,No,574
+Veracruz de Ignacio de la Llave,Arkansas,Arkansas,No,574
+Puebla,Kansas,Kansas,No,572
+Hidalgo,Washington,Washington,No,570
+Sonora,Utah,Utah,No,567
+Puebla,Wisconsin,Wisconsin,No,566
+Sinaloa,Michigan,Michigan,No,563
+Tamaulipas,South Carolina,South Carolina,No,562
+Puebla,New Jersey,Mexico,Yes,562
+Guanajuato,Iowa,Iowa,No,562
+Nuevo León,Alabama,Mexico,Yes,562
+Aguascalientes,Texas,Mexico,Yes,561
+Guerrero,Utah,Utah,No,560
+Jalisco,Oregon,Mexico,Yes,559
+Yucatán,Oregon,Oregon,No,557
+Quintana Roo,California,California,No,557
+Sonora,Washington,Washington,No,555
+Nayarit,Oregon,Oregon,No,555
+San Luis Potosí,Florida,Mexico,Yes,554
+Querétaro,Louisiana,Louisiana,No,552
+San Luis Potosí,Mississippi,Mississippi,No,549
+Jalisco,Oklahoma,Oklahoma,No,548
+Hidalgo,Maryland,Mexico,Yes,546
+Querétaro,Tennessee,Tennessee,No,546
+Morelos,Illinois,Illinois,No,545
+Hidalgo,South Carolina,South Carolina,No,541
+Nayarit,Florida,Florida,No,540
+Zacatecas,Oklahoma,Oklahoma,No,539
+Veracruz de Ignacio de la Llave,Kentucky,Kentucky,No,537
+Guanajuato,Louisiana,Louisiana,No,536
+Aguascalientes,Florida,Florida,No,536
+Chiapas,Pennsylvania,Mexico,Yes,533
+Oaxaca,Pennsylvania,Pennsylvania,No,533
+Nuevo León,Texas,Louisiana,No,532
+Chiapas,Kentucky,Mexico,Yes,529
+Chihuahua,Oklahoma,Texas,No,526
+Querétaro,Colorado,Mexico,Yes,526
+Guanajuato,Alabama,Alabama,No,524
+Zacatecas,Michigan,Mexico,Yes,523
+Michoacán de Ocampo,Washington,Mexico,Yes,520
+Guanajuato,Indiana,Indiana,No,513
+Jalisco,Arkansas,Arkansas,No,512
+Guerrero,Kentucky,Kentucky,No,512
+Puebla,Nebraska,Nebraska,No,507
+Oaxaca,Georgia,California,No,507
+Nayarit,Texas,Texas,No,504
+Oaxaca,Vermont,Vermont,No,499
+Guanajuato,Oklahoma,Mexico,Yes,497
+Zacatecas,Illinois,Illinois,No,496
+Chiapas,Florida,Mexico,Yes,494
+Chiapas,Georgia,Mexico,Yes,494
+Zacatecas,North Carolina,Mexico,Yes,493
+Puebla,Oklahoma,Oklahoma,No,492
+Michoacán de Ocampo,Wyoming,Wyoming,No,491
+Chiapas,California,New York,No,490
+Colima,California,Mexico,Yes,490
+Puebla,Washington,Mexico,Yes,489
+Nuevo León,Mississippi,Mississippi,No,486
+Chiapas,Texas,New York,No,485
+Tabasco,Indiana,Indiana,No,484
+Chiapas,Washington,Washington,No,482
+Durango,Georgia,Georgia,No,480
+Zacatecas,Florida,Mexico,Yes,478
+San Luis Potosí,Texas,Michigan,No,478
+Zacatecas,Virginia,Virginia,No,477
+Guanajuato,Colorado,Colorado,No,477
+Hidalgo,Arkansas,Arkansas,No,474
+Colima,Washington,Mexico,Yes,473
+Zacatecas,Indiana,Indiana,No,471
+Chihuahua,New Mexico,Mexico,Yes,471
+Querétaro,Louisiana,Mexico,Yes,470
+San Luis Potosí,Arizona,Arizona,No,469
+Nuevo León,California,Mexico,Yes,469
+Durango,Nevada,Nevada,No,469
+Chiapas,Michigan,Michigan,No,468
+Michoacán de Ocampo,Hawaii,Hawaii,No,466
+Nuevo León,Georgia,Georgia,No,465
+Michoacán de Ocampo,Utah,Mexico,Yes,464
+Michoacán de Ocampo,Colorado,Colorado,No,464
+Durango,New Mexico,New Mexico,No,464
+Michoacán de Ocampo,Georgia,South Carolina,No,464
+Puebla,Michigan,Michigan,No,458
+Guanajuato,Washington,Mexico,Yes,457
+Tabasco,Arizona,Arizona,No,456
+Michoacán de Ocampo,Nevada,Mexico,Yes,455
+Baja California,New York,New York,No,454
+San Luis Potosí,Missouri,Missouri,No,453
+Puebla,Delaware,Delaware,No,452
+Michoacán de Ocampo,Kentucky,Alabama,No,451
+Michoacán de Ocampo,Michigan,Michigan,No,451
+Chiapas,North Carolina,California,No,450
+Morelos,North Carolina,North Carolina,No,448
+Oaxaca,Mississippi,Mississippi,No,446
+Puebla,Pennsylvania,New York,No,445
+Michoacán de Ocampo,Virginia,Mexico,Yes,443
+San Luis Potosí,Oklahoma,Oklahoma,No,442
+Zacatecas,Florida,Florida,No,442
+Oaxaca,Ohio,Ohio,No,441
+Guerrero,Virginia,Virginia,No,438
+Chiapas,Tennessee,Tennessee,No,437
+Chihuahua,Montana,Montana,No,436
+Chihuahua,North Dakota,North Dakota,No,436
+Oaxaca,New Jersey,Georgia,No,434
+Guerrero,Illinois,Mexico,Yes,434
+Morelos,Florida,Florida,No,433
+Nayarit,Arizona,Arizona,No,430
+Oaxaca,Texas,Mexico,Yes,429
+Chiapas,South Carolina,California,No,428
+Oaxaca,Arkansas,Arkansas,No,427
+Guanajuato,Kentucky,Kentucky,No,425
+Chihuahua,Kansas,Kansas,No,425
+Chihuahua,Oklahoma,Mexico,Yes,422
+Oaxaca,Kansas,Kansas,No,422
+Michoacán de Ocampo,North Carolina,Mexico,Yes,420
+Nayarit,Virginia,Virginia,No,417
+Guanajuato,New Jersey,New Jersey,No,415
+Aguascalientes,New Mexico,New Mexico,No,414
+Chiapas,Illinois,Texas,No,413
+Guerrero,Kansas,Kansas,No,412
+Guerrero,Alabama,Florida,No,412
+Guerrero,Nebraska,Nebraska,No,411
+Chiapas,Texas,Mexico,Yes,410
+Chiapas,Virginia,Virginia,No,409
+Sinaloa,Texas,Mexico,Yes,407
+Chiapas,New Jersey,New Jersey,No,406
+Oaxaca,California,Alabama,No,404
+Michoacán de Ocampo,Texas,Mexico,Yes,404
+San Luis Potosí,Massachusetts,Mexico,Yes,402
+Chiapas,Rhode Island,Rhode Island,No,402
+Querétaro,Florida,Texas,No,401
+Querétaro,Michigan,Mexico,Yes,401
+Oaxaca,South Carolina,California,No,398
+Oaxaca,Connecticut,Connecticut,No,398
+Guanajuato,California,North Carolina,No,395
+Guerrero,Colorado,Colorado,No,392
+Baja California,Louisiana,Louisiana,No,392
+Michoacán de Ocampo,New York,New York,No,387
+Guanajuato,California,Oregon,No,386
+Querétaro,Kansas,Kansas,No,386
+Zacatecas,Ohio,Ohio,No,382
+Zacatecas,Missouri,Mexico,Yes,380
+Coahuila de Zaragoza,Illinois,Mexico,Yes,379
+Sonora,Kansas,Kansas,No,378
+Tamaulipas,Michigan,Michigan,No,376
+Tlaxcala,Texas,Texas,No,373
+Coahuila de Zaragoza,Wisconsin,Wisconsin,No,372
+Tamaulipas,Illinois,Illinois,No,372
+Nayarit,Oregon,Mexico,Yes,371
+San Luis Potosí,Texas,Georgia,No,370
+Chiapas,Arizona,Mexico,Yes,370
+Campeche,Texas,Texas,No,369
+Guerrero,Pennsylvania,New Jersey,No,367
+Michoacán de Ocampo,Minnesota,Mexico,Yes,366
+Oaxaca,New Jersey,California,No,366
+Oaxaca,Indiana,Indiana,No,366
+Tamaulipas,Texas,Tennessee,No,364
+Puebla,Virginia,California,No,363
+Tamaulipas,Florida,Georgia,No,363
+Oaxaca,Tennessee,Mexico,Yes,361
+Tamaulipas,Oklahoma,Mexico,Yes,360
+Tabasco,Virginia,Virginia,No,356
+Tlaxcala,New York,New York,No,356
+Querétaro,Tennessee,Mexico,Yes,353
+Aguascalientes,California,Mexico,Yes,353
+Nayarit,Texas,Mexico,Yes,350
+Baja California,Alaska,Alaska,No,348
+Oaxaca,Minnesota,Mexico,Yes,348
+Querétaro,Mississippi,Mexico,Yes,346
+Querétaro,Arizona,Texas,No,346
+Coahuila de Zaragoza,Florida,Florida,No,345
+Aguascalientes,Illinois,Mexico,Yes,344
+San Luis Potosí,California,North Carolina,No,343
+Guerrero,Texas,Indiana,No,343
+Durango,Missouri,Missouri,No,342
+Tamaulipas,Georgia,Virginia,No,342
+Durango,Utah,Utah,No,342
+Durango,Louisiana,Mexico,Yes,339
+Baja California,Illinois,Illinois,No,338
+Durango,Washington,Mexico,Yes,338
+Chihuahua,Tennessee,Tennessee,No,338
+Guerrero,Florida,Illinois,No,338
+Durango,North Carolina,North Carolina,No,333
+Zacatecas,Idaho,Idaho,No,333
+Zacatecas,Illinois,Mexico,Yes,332
+Durango,New Mexico,Mexico,Yes,331
+Tamaulipas,Georgia,Georgia,No,331
+Tamaulipas,Virginia,Mexico,Yes,331
+Guerrero,Washington,Mexico,Yes,331
+Tamaulipas,Oregon,Mexico,Yes,329
+Nayarit,Nevada,Nevada,No,329
+Querétaro,Indiana,Mexico,Yes,329
+Coahuila de Zaragoza,Nevada,Nevada,No,329
+Tamaulipas,Arizona,California,No,329
+Hidalgo,Kentucky,Mexico,Yes,327
+Tamaulipas,North Dakota,North Dakota,No,326
+Oaxaca,Michigan,Mexico,Yes,325
+Zacatecas,Kansas,Kansas,No,321
+Oaxaca,Colorado,Mexico,Yes,320
+Chihuahua,Arkansas,Arkansas,No,320
+Durango,Arizona,Arizona,No,320
+Durango,New York,New York,No,319
+Zacatecas,Pennsylvania,Pennsylvania,No,319
+Guanajuato,California,Texas,No,319
+Chihuahua,Nebraska,Nebraska,No,318
+Baja California,Arizona,Arizona,No,317
+Hidalgo,Arizona,Arizona,No,316
+Zacatecas,Iowa,Mexico,Yes,316
+Durango,Colorado,Mexico,Yes,316
+Baja California,Ohio,Ohio,No,316
+Morelos,Oregon,Oregon,No,315
+Durango,North Carolina,Mexico,Yes,315
+Durango,Florida,Florida,No,315
+Baja California,Oregon,Oregon,No,314
+Michoacán de Ocampo,Illinois,Mexico,Yes,313
+Morelos,Arizona,Mexico,Yes,312
+Zacatecas,South Dakota,South Dakota,No,312
+Chihuahua,Nevada,Nevada,No,311
+Hidalgo,Maryland,Maryland,No,309
+Baja California,Texas,Mexico,Yes,308
+Guerrero,Oregon,Oregon,No,307
+Baja California,South Carolina,Mexico,Yes,306
+Guerrero,Indiana,Mexico,Yes,306
+Baja California,Iowa,Iowa,No,306
+Hidalgo,California,Florida,No,305
+Tamaulipas,California,Mexico,Yes,305
+Hidalgo,Illinois,Illinois,No,305
+Baja California Sur,Georgia,Georgia,No,304
+Tlaxcala,North Dakota,North Dakota,No,304
+Sinaloa,Florida,Mexico,Yes,303
+Durango,Tennessee,Mexico,Yes,302
+Zacatecas,Nevada,Nevada,No,302
+Tamaulipas,Louisiana,Louisiana,No,302
+Yucatán,Colorado,Colorado,No,302
+Hidalgo,Ohio,Mexico,Yes,300
+Durango,Nebraska,Mexico,Yes,299
+Guerrero,Wisconsin,Washington,No,298
+Michoacán de Ocampo,Missouri,Missouri,No,297
+Zacatecas,New Mexico,New Mexico,No,295
+Sonora,Nevada,Nevada,No,294
+Sinaloa,California,Delaware,No,292
+Zacatecas,Montana,Montana,No,290
+Morelos,New Jersey,New Jersey,No,289
+Tamaulipas,Colorado,Mexico,Yes,287
+Zacatecas,Nebraska,Mexico,Yes,287
+Oaxaca,Arizona,Mexico,Yes,286
+Aguascalientes,Tennessee,Tennessee,No,285
+Nayarit,Pennsylvania,Pennsylvania,No,285
+Sinaloa,Oregon,Oregon,No,284
+Hidalgo,Nevada,California,No,283
+Hidalgo,Mississippi,Florida,No,283
+Hidalgo,Virginia,Mexico,Yes,279
+Hidalgo,Louisiana,Louisiana,No,279
+Hidalgo,Virginia,Virginia,No,279
+Querétaro,New York,New York,No,278
+Hidalgo,Georgia,Mexico,Yes,278
+Querétaro,Montana,Montana,No,276
+Sinaloa,Tennessee,Tennessee,No,275
+Tamaulipas,North Dakota,Mexico,Yes,275
+Sonora,Texas,Mexico,Yes,275
+San Luis Potosí,Nevada,Nevada,No,274
+Tlaxcala,Idaho,Idaho,No,274
+San Luis Potosí,Texas,Nevada,No,274
+Hidalgo,Ohio,Ohio,No,274
+Hidalgo,Pennsylvania,Mexico,Yes,273
+Sinaloa,Ohio,Mexico,Yes,271
+Nuevo León,Illinois,Illinois,No,271
+Guerrero,North Carolina,South Carolina,No,270
+Nayarit,Colorado,Colorado,No,268
+Guerrero,Arkansas,Arkansas,No,267
+Sinaloa,Colorado,California,No,267
+Sinaloa,Ohio,Ohio,No,267
+Quintana Roo,Florida,Mexico,Yes,266
+Guerrero,Georgia,North Carolina,No,265
+Hidalgo,Texas,Georgia,No,265
+Nayarit,Colorado,Mexico,Yes,264
+Hidalgo,Oregon,Mexico,Yes,264
+Hidalgo,South Dakota,South Dakota,No,263
+Colima,Texas,Texas,No,263
+Coahuila de Zaragoza,Colorado,Mexico,Yes,263
+Nayarit,Tennessee,Mexico,Yes,263
+Tamaulipas,Arkansas,Mexico,Yes,262
+Coahuila de Zaragoza,Kansas,Kansas,No,262
+Querétaro,California,Nevada,No,261
+Querétaro,Nevada,South Carolina,No,261
+Querétaro,Nevada,Nevada,No,261
+Sinaloa,Pennsylvania,Pennsylvania,No,261
+Sonora,South Dakota,South Dakota,No,259
+Sonora,South Carolina,Washington,No,259
+Aguascalientes,Nevada,Mexico,Yes,259
+Tamaulipas,Louisiana,Mexico,Yes,258
+Tabasco,Oregon,Oregon,No,255
+Sinaloa,Louisiana,Louisiana,No,254
+Sinaloa,North Dakota,North Carolina,No,252
+Durango,Oregon,Oregon,No,252
+Hidalgo,California,Mexico,Yes,251
+Aguascalientes,Utah,Utah,No,251
+Sonora,Washington,Arizona,No,250
+Tlaxcala,Michigan,Michigan,No,250
+Tamaulipas,Kentucky,Kentucky,No,246
+Tlaxcala,Louisiana,Louisiana,No,246
+Aguascalientes,Massachusetts,Massachusetts,No,245
+Coahuila de Zaragoza,Colorado,Colorado,No,244
+Sonora,New York,Mexico,Yes,244
+Sinaloa,Arizona,California,No,243
+Sinaloa,Washington,Washington,No,242
+San Luis Potosí,Arkansas,Missouri,No,242
+San Luis Potosí,Texas,Illinois,No,242
+Hidalgo,Missouri,Missouri,No,241
+Sonora,Virginia,Virginia,No,241
+Sinaloa,South Dakota,South Dakota,No,241
+Tabasco,Florida,Florida,No,241
+Tlaxcala,Virginia,Virginia,No,240
+Hidalgo,Kentucky,Kentucky,No,239
+Hidalgo,Tennessee,Tennessee,No,238
+Sonora,Washington,Mexico,Yes,238
+Hidalgo,New Mexico,New Mexico,No,238
+Sonora,Nebraska,Nebraska,No,237
+Sinaloa,Nevada,Nevada,No,236
+Nayarit,Nevada,Mexico,Yes,236
+San Luis Potosí,Kentucky,Kentucky,No,236
+Sonora,Pennsylvania,Pennsylvania,No,235
+Tlaxcala,Illinois,Illinois,No,235
+Sonora,Indiana,Indiana,No,234
+Tamaulipas,Arizona,Mexico,Yes,233
+Sonora,South Carolina,South Carolina,No,232
+Sonora,Arizona,California,No,232
+Sonora,Oregon,Mexico,Yes,231
+Tabasco,Oklahoma,Oklahoma,No,230
+Campeche,California,Mexico,Yes,230
+Tamaulipas,Alabama,Alabama,No,229
+Hidalgo,Pennsylvania,Pennsylvania,No,228
+Tlaxcala,Georgia,Mexico,Yes,227
+Nayarit,North Carolina,North Carolina,No,226
+Campeche,Florida,Mexico,Yes,226
+Tabasco,Texas,Tennessee,No,225
+Aguascalientes,Washington,Mexico,Yes,225
+Tabasco,Illinois,Illinois,No,223
+Tlaxcala,Washington,Washington,No,221
+Hidalgo,Wisconsin,Wisconsin,No,219
+Querétaro,Illinois,Illinois,No,218
+Durango,Virginia,Virginia,No,218
+Morelos,Ohio,Ohio,No,215
+Sonora,Texas,Arizona,No,214
+Hidalgo,Nebraska,Nebraska,No,214
+Sonora,Iowa,Arizona,No,213
+Tabasco,Texas,New York,No,213
+Sonora,Hawaii,Mexico,Yes,213
+San Luis Potosí,Oklahoma,Mexico,Yes,213
+Colima,New Mexico,Mexico,Yes,212
+San Luis Potosí,Alabama,Alabama,No,211
+San Luis Potosí,Colorado,Colorado,No,211
+Querétaro,Oklahoma,Oklahoma,No,210
+San Luis Potosí,Oregon,Oregon,No,210
+Morelos,Kentucky,Kentucky,No,209
+Puebla,Pennsylvania,Mexico,Yes,209
+San Luis Potosí,Georgia,Indiana,No,208
+San Luis Potosí,Ohio,Ohio,No,208
+San Luis Potosí,Minnesota,Minnesota,No,208
+Yucatán,Louisiana,Mexico,Yes,205
+San Luis Potosí,Michigan,Mexico,Yes,204
+Quintana Roo,Michigan,Michigan,No,204
+Sinaloa,Oregon,Mexico,Yes,203
+Sinaloa,Utah,Mexico,Yes,202
+Nuevo León,Texas,Massachusetts,No,201
+San Luis Potosí,Massachusetts,Texas,No,201
+Colima,Illinois,Mexico,Yes,200
+Zacatecas,California,Tennessee,No,200
+Zacatecas,Illinois,Texas,No,200
+Aguascalientes,Nebraska,Nebraska,No,198
+Querétaro,New Mexico,New Mexico,No,198
+Aguascalientes,Arkansas,Arkansas,No,198
+Querétaro,Arkansas,Mexico,Yes,198
+Zacatecas,Mississippi,Mexico,Yes,197
+San Luis Potosí,North Carolina,Mexico,Yes,196
+Colima,Texas,California,No,195
+Durango,Indiana,Indiana,No,194
+San Luis Potosí,New Mexico,New Mexico,No,193
+San Luis Potosí,Pennsylvania,Pennsylvania,No,193
+San Luis Potosí,California,Texas,No,193
+San Luis Potosí,California,Mexico,Yes,193
+San Luis Potosí,Nebraska,Nebraska,No,192
+Durango,Indiana,Texas,No,192
+San Luis Potosí,Texas,North Carolina,No,192
+San Luis Potosí,Indiana,Mexico,Yes,190
+Durango,Illinois,Texas,No,188
+Durango,Nebraska,Nebraska,No,188
+Querétaro,Tennessee,Kentucky,No,187
+San Luis Potosí,Louisiana,Mexico,Yes,184
+San Luis Potosí,Delaware,Delaware,No,184
+San Luis Potosí,Idaho,Idaho,No,184
+Zacatecas,Missouri,Missouri,No,183
+Aguascalientes,New York,California,No,182
+Morelos,Indiana,Indiana,No,181
+Hidalgo,Illinois,Mexico,Yes,179
+Zacatecas,California,North Dakota,No,179
+Yucatán,Florida,Florida,No,179
+Sinaloa,Florida,Florida,No,178
+Quintana Roo,Washington,Washington,No,178
+Hidalgo,Oklahoma,Oklahoma,No,177
+Hidalgo,Louisiana,California,No,177
+Querétaro,Mississippi,Mississippi,No,177
+Hidalgo,New York,Mexico,Yes,177
+Durango,Iowa,Iowa,No,174
+Oaxaca,Minnesota,Minnesota,No,174
+Morelos,Illinois,Mexico,Yes,172
+Tabasco,Alabama,Alabama,No,168
+San Luis Potosí,Missouri,Mississippi,No,168
+Querétaro,Minnesota,Minnesota,No,168
+Durango,Texas,Colorado,No,165
+Durango,Maryland,Mexico,Yes,165
+Durango,Arizona,Mexico,Yes,164
+Durango,Tennessee,Tennessee,No,164
+Durango,California,North Carolina,No,163
+Zacatecas,Arkansas,Arkansas,No,162
+Zacatecas,Ohio,Mexico,Yes,162
+Morelos,Texas,Mexico,Yes,161
+Colima,New York,Mexico,Yes,160
+Nayarit,Arizona,Mexico,Yes,160
+Zacatecas,Colorado,Georgia,No,159
+Aguascalientes,Oklahoma,Mexico,Yes,159
+Zacatecas,New Mexico,Mexico,Yes,159
+Durango,Texas,Oklahoma,No,158
+Colima,Nevada,Nevada,No,157
+Colima,Oregon,Mexico,Yes,157
+Zacatecas,Iowa,Iowa,No,156
+Zacatecas,Oregon,Mexico,Yes,155
+Zacatecas,California,Texas,No,155
+Querétaro,California,Florida,No,155
+Durango,South Carolina,South Carolina,No,154
+Zacatecas,Texas,North Carolina,No,154
+Aguascalientes,Colorado,Mexico,Yes,152
+Durango,Alabama,Illinois,No,152
+Durango,California,Illinois,No,150
+Morelos,Minnesota,Minnesota,No,150
+Zacatecas,Texas,Tennessee,No,149
+Zacatecas,Florida,Indiana,No,148
+Durango,Mississippi,Mexico,Yes,148
+Quintana Roo,New York,Mexico,Yes,148
+Durango,California,Texas,No,148
+Sinaloa,Kentucky,Kentucky,No,148
+Zacatecas,South Carolina,South Carolina,No,148
+Morelos,Colorado,Colorado,No,148
+Zacatecas,Texas,Florida,No,147
+Zacatecas,Idaho,Mexico,Yes,146
+Durango,Arkansas,Arkansas,No,146
+Morelos,North Carolina,Mexico,Yes,146
+Quintana Roo,New York,New York,No,146
+Durango,New York,Mexico,Yes,144
+Quintana Roo,Utah,Utah,No,144
+San Luis Potosí,New York,Arizona,No,143
+Aguascalientes,Oregon,Oregon,No,143
+Nayarit,Virginia,Mexico,Yes,141
+Zacatecas,Louisiana,Louisiana,No,141
+Zacatecas,Mississippi,Mississippi,No,141
+Nayarit,Utah,Utah,No,141
+Zacatecas,Idaho,Washington,No,139
+Zacatecas,Georgia,Arizona,No,139
+Zacatecas,Wyoming,Wyoming,No,139
+Tlaxcala,Pennsylvania,Pennsylvania,No,139
+Nayarit,Utah,Mexico,Yes,138
+Colima,New York,New York,No,137
+Nayarit,Alabama,Alabama,No,137
+Zacatecas,South Carolina,North Carolina,No,137
+Nayarit,New York,New York,No,136
+Zacatecas,Minnesota,Mexico,Yes,136
+Zacatecas,Maryland,Maryland,No,136
+Zacatecas,Georgia,Mexico,Yes,135
+Zacatecas,New York,New York,No,134
+Aguascalientes,Louisiana,Mexico,Yes,134
+Nayarit,Indiana,Mexico,Yes,134
+Colima,Texas,Mexico,Yes,131
+San Luis Potosí,Indiana,Indiana,No,131
+Tlaxcala,Arkansas,Arkansas,No,131
+Zacatecas,Arkansas,Mexico,Yes,130
+Durango,Oklahoma,Oklahoma,No,130
+Aguascalientes,Arizona,Mexico,Yes,129
+Morelos,Florida,Mexico,Yes,129
+Zacatecas,Iowa,Arkansas,No,129
+Nayarit,North Carolina,North Dakota,No,128
+Zacatecas,Oklahoma,Colorado,No,128
+Nayarit,North Carolina,Mexico,Yes,128
+Aguascalientes,Tennessee,Mexico,Yes,127
+Zacatecas,Wisconsin,Mexico,Yes,127
+Aguascalientes,South Dakota,South Dakota,No,127
+Nayarit,California,Kentucky,No,127
+Tlaxcala,Ohio,Ohio,No,127
+Nayarit,Illinois,Mexico,Yes,127
+Colima,Oregon,Oregon,No,126
+Aguascalientes,Iowa,Iowa,No,124
+Aguascalientes,Iowa,Mexico,Yes,123
+Nayarit,Vermont,Vermont,No,122
+Nayarit,New York,Mexico,Yes,122
+Nayarit,Idaho,Idaho,No,122
+Aguascalientes,Minnesota,Minnesota,No,122
+Tlaxcala,New Jersey,New Jersey,No,121
+Tlaxcala,New Jersey,Mexico,Yes,121
+Nayarit,New Mexico,Mexico,Yes,121
+Zacatecas,North Carolina,North Dakota,No,121
+Nayarit,Ohio,Mexico,Yes,121
+Aguascalientes,Georgia,Georgia,No,120
+Baja California Sur,Washington,Washington,No,119
+Baja California Sur,Arizona,Mexico,Yes,118
+Aguascalientes,Kansas,Mexico,Yes,117
+Nayarit,Michigan,Mexico,Yes,116
+Quintana Roo,Indiana,Indiana,No,114
+Aguascalientes,California,Texas,No,114
+Nayarit,Wisconsin,Wisconsin,No,114
+Aguascalientes,Nevada,Nevada,No,113
+Tlaxcala,Oregon,Mexico,Yes,113
+Campeche,Colorado,Mexico,Yes,112
+Ciudad de México,Arizona,Mexico,Yes,112
+Nayarit,North Dakota,Mexico,Yes,111
+Nayarit,California,Louisiana,No,110
+Campeche,Georgia,Georgia,No,110
+Campeche,Alabama,Alabama,No,108
+Tlaxcala,Washington,Mexico,Yes,108
+Nayarit,Georgia,Georgia,No,108
+Nayarit,California,Colorado,No,108
+Campeche,Florida,Florida,No,107
+Tlaxcala,Kansas,Kansas,No,105
+Tlaxcala,Georgia,Georgia,No,105
+Tlaxcala,Wyoming,Wyoming,No,105
+Tlaxcala,South Dakota,South Dakota,No,105
+Tlaxcala,Alaska,Alaska,No,105
+Tlaxcala,Florida,Florida,No,105
+Nayarit,Washington,Mexico,Yes,104
+Tlaxcala,North Carolina,North Carolina,No,104
+Baja California Sur,Illinois,Illinois,No,103
+Baja California Sur,Colorado,Colorado,No,103
+Colima,Arizona,Arizona,No,103
+Tlaxcala,Maryland,Maryland,No,103
+Tlaxcala,North Dakota,Mexico,Yes,102
+Querétaro,Arizona,Mexico,Yes,101
+Tlaxcala,Texas,Mexico,Yes,99
+Quintana Roo,Alaska,Alaska,No,99
+Nayarit,North Carolina,South Dakota,No,99
+Campeche,North Carolina,Mexico,Yes,97
+Colima,Nevada,Mexico,Yes,96
+Nayarit,Oklahoma,Mexico,Yes,96
+Quintana Roo,Alabama,Alabama,No,93
+Campeche,Nevada,Nevada,No,89
+Nayarit,Florida,Mexico,Yes,88
+Campeche,Texas,Mexico,Yes,84
+Campeche,Missouri,Missouri,No,84
+Campeche,North Carolina,North Carolina,No,84
+Campeche,New York,California,No,83
+Yucatán,Texas,Mexico,Yes,82
+Campeche,Indiana,Indiana,No,81
+Campeche,Tennessee,Tennessee,No,80
+Aguascalientes,Texas,Missouri,No,79
+Campeche,Georgia,Mexico,Yes,79
+Baja California Sur,New Jersey,Mexico,Yes,77
+Colima,Louisiana,Mexico,Yes,73
+Baja California Sur,Colorado,Mexico,Yes,70
+Baja California Sur,Florida,Mexico,Yes,68
+Baja California Sur,Wisconsin,Wisconsin,No,67
+Colima,Arizona,Mexico,Yes,65
+Colima,Illinois,Illinois,No,60
+Colima,Utah,Utah,No,60
+Baja California Sur,Kansas,Kansas,No,58
+Colima,Florida,Florida,No,58
+Baja California Sur,California,Mexico,Yes,57
+Baja California Sur,Nevada,Nevada,No,55
+Colima,Colorado,Colorado,No,50
+Colima,Indiana,Indiana,No,47

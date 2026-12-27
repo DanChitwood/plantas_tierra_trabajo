@@ -1,0 +1,49 @@
+language,layer,layer_prefix,layer_order,raw_label,display_raw_label,pct_rounded,display_label,weighted_estimate,layer_share_pct,hex_color,ribbon_rgba,is_included
+en,Layer 1: Mexican Origin State,L1:,1,Other Mexican States,Other Mexican States,42,Other Mexican States (42%),432911.0,42.3784,#d9d9d9,"rgba(217, 217, 217, 0.4)",True
+en,Layer 1: Mexican Origin State,L1:,2,Veracruz de Ignacio de la Llave,Veracruz de Ignacio de la Llave,9,Veracruz de Ignacio de la Llave (9%),87560.0,8.5714,#bebada,"rgba(190, 186, 218, 0.4)",True
+en,Layer 1: Mexican Origin State,L1:,3,Guanajuato,Guanajuato,8,Guanajuato (8%),83983.0,8.2212,#80b1d3,"rgba(128, 177, 211, 0.4)",True
+en,Layer 1: Mexican Origin State,L1:,4,Oaxaca,Oaxaca,7,Oaxaca (7%),72325.0,7.08,#fdb462,"rgba(253, 180, 98, 0.4)",True
+en,Layer 1: Mexican Origin State,L1:,5,Michoacán de Ocampo,Michoacán de Ocampo,7,Michoacán de Ocampo (7%),70656.0,6.9166,#fb8072,"rgba(251, 128, 114, 0.4)",True
+en,Layer 1: Mexican Origin State,L1:,6,Guerrero,Guerrero,6,Guerrero (6%),62279.0,6.0966,#bc80bd,"rgba(188, 128, 189, 0.4)",True
+en,Layer 1: Mexican Origin State,L1:,7,Chiapas,Chiapas,6,Chiapas (6%),56442.0,5.5252,#ccebc5,"rgba(204, 235, 197, 0.4)",True
+en,Layer 1: Mexican Origin State,L1:,8,Jalisco,Jalisco,5,Jalisco (5%),55576.0,5.4404,#b3de69,"rgba(179, 222, 105, 0.4)",True
+en,Layer 1: Mexican Origin State,L1:,9,Hidalgo,Hidalgo,4,Hidalgo (4%),40382.0,3.9531,#ffffb3,"rgba(255, 255, 179, 0.4)",True
+en,Layer 1: Mexican Origin State,L1:,10,Sinaloa,Sinaloa,3,Sinaloa (3%),30951.0,3.0298,#fccde5,"rgba(252, 205, 229, 0.4)",True
+en,Layer 1: Mexican Origin State,L1:,11,Baja California,Baja California,3,Baja California (3%),28473.0,2.7873,#8dd3c7,"rgba(141, 211, 199, 0.4)",True
+en,Layer 2: Initial U.S. Region,L2:,1,Southwest,Southwest,26,Southwest (26%),537390.0,26.303,#ffd92f,"rgba(255, 217, 47, 0.4)",True
+en,Layer 2: Initial U.S. Region,L2:,2,California,California,26,California (26%),532012.0,26.0398,#66c2a5,"rgba(102, 194, 165, 0.4)",True
+en,Layer 2: Initial U.S. Region,L2:,3,Southeast,Southeast,14,Southeast (14%),295366.0,14.4569,#a6d854,"rgba(166, 216, 84, 0.4)",True
+en,Layer 2: Initial U.S. Region,L2:,4,Northwest,Northwest,12,Northwest (12%),241314.0,11.8113,#fc8d62,"rgba(252, 141, 98, 0.4)",True
+en,Layer 2: Initial U.S. Region,L2:,5,Midwest,Midwest,11,Midwest (11%),224548.0,10.9907,#8da0cb,"rgba(141, 160, 203, 0.4)",True
+en,Layer 2: Initial U.S. Region,L2:,6,East,East,10,East (10%),212446.0,10.3983,#e78ac3,"rgba(231, 138, 195, 0.4)",True
+en,Layer 3: Current U.S. Region,L3:,1,California,California,21,California (21%),214469.0,20.9947,#66c2a5,"rgba(102, 194, 165, 0.4)",True
+en,Layer 3: Current U.S. Region,L3:,2,Return to Mexico,Return to Mexico,20,Return to Mexico (20%),209172.0,20.4762,#e7298a,"rgba(231, 41, 138, 0.4)",True
+en,Layer 3: Current U.S. Region,L3:,3,Southwest,Southwest,20,Southwest (20%),202539.0,19.8269,#ffd92f,"rgba(255, 217, 47, 0.4)",True
+en,Layer 3: Current U.S. Region,L3:,4,Southeast,Southeast,11,Southeast (11%),114190.0,11.1782,#a6d854,"rgba(166, 216, 84, 0.4)",True
+en,Layer 3: Current U.S. Region,L3:,5,Northwest,Northwest,10,Northwest (10%),100593.0,9.8472,#fc8d62,"rgba(252, 141, 98, 0.4)",True
+en,Layer 3: Current U.S. Region,L3:,6,Midwest,Midwest,9,Midwest (9%),90924.0,8.9007,#8da0cb,"rgba(141, 160, 203, 0.4)",True
+en,Layer 3: Current U.S. Region,L3:,7,East,East,9,East (9%),89651.0,8.7761,#e78ac3,"rgba(231, 138, 195, 0.4)",True
+es,Capa 1: Estado de origen en México,L1:,1,Other Mexican States,Otros estados de México,42,Otros estados de México (42%),432911.0,42.3784,#d9d9d9,"rgba(217, 217, 217, 0.4)",True
+es,Capa 1: Estado de origen en México,L1:,2,Veracruz de Ignacio de la Llave,Veracruz de Ignacio de la Llave,9,Veracruz de Ignacio de la Llave (9%),87560.0,8.5714,#bebada,"rgba(190, 186, 218, 0.4)",True
+es,Capa 1: Estado de origen en México,L1:,3,Guanajuato,Guanajuato,8,Guanajuato (8%),83983.0,8.2212,#80b1d3,"rgba(128, 177, 211, 0.4)",True
+es,Capa 1: Estado de origen en México,L1:,4,Oaxaca,Oaxaca,7,Oaxaca (7%),72325.0,7.08,#fdb462,"rgba(253, 180, 98, 0.4)",True
+es,Capa 1: Estado de origen en México,L1:,5,Michoacán de Ocampo,Michoacán de Ocampo,7,Michoacán de Ocampo (7%),70656.0,6.9166,#fb8072,"rgba(251, 128, 114, 0.4)",True
+es,Capa 1: Estado de origen en México,L1:,6,Guerrero,Guerrero,6,Guerrero (6%),62279.0,6.0966,#bc80bd,"rgba(188, 128, 189, 0.4)",True
+es,Capa 1: Estado de origen en México,L1:,7,Chiapas,Chiapas,6,Chiapas (6%),56442.0,5.5252,#ccebc5,"rgba(204, 235, 197, 0.4)",True
+es,Capa 1: Estado de origen en México,L1:,8,Jalisco,Jalisco,5,Jalisco (5%),55576.0,5.4404,#b3de69,"rgba(179, 222, 105, 0.4)",True
+es,Capa 1: Estado de origen en México,L1:,9,Hidalgo,Hidalgo,4,Hidalgo (4%),40382.0,3.9531,#ffffb3,"rgba(255, 255, 179, 0.4)",True
+es,Capa 1: Estado de origen en México,L1:,10,Sinaloa,Sinaloa,3,Sinaloa (3%),30951.0,3.0298,#fccde5,"rgba(252, 205, 229, 0.4)",True
+es,Capa 1: Estado de origen en México,L1:,11,Baja California,Baja California,3,Baja California (3%),28473.0,2.7873,#8dd3c7,"rgba(141, 211, 199, 0.4)",True
+es,Capa 2: Región inicial en EE. UU.,L2:,1,Southwest,Suroeste,26,Suroeste (26%),537390.0,26.303,#ffd92f,"rgba(255, 217, 47, 0.4)",True
+es,Capa 2: Región inicial en EE. UU.,L2:,2,California,California,26,California (26%),532012.0,26.0398,#66c2a5,"rgba(102, 194, 165, 0.4)",True
+es,Capa 2: Región inicial en EE. UU.,L2:,3,Southeast,Sureste,14,Sureste (14%),295366.0,14.4569,#a6d854,"rgba(166, 216, 84, 0.4)",True
+es,Capa 2: Región inicial en EE. UU.,L2:,4,Northwest,Noroeste,12,Noroeste (12%),241314.0,11.8113,#fc8d62,"rgba(252, 141, 98, 0.4)",True
+es,Capa 2: Región inicial en EE. UU.,L2:,5,Midwest,Medio Oeste,11,Medio Oeste (11%),224548.0,10.9907,#8da0cb,"rgba(141, 160, 203, 0.4)",True
+es,Capa 2: Región inicial en EE. UU.,L2:,6,East,Este,10,Este (10%),212446.0,10.3983,#e78ac3,"rgba(231, 138, 195, 0.4)",True
+es,Capa 3: Región actual en EE. UU.,L3:,1,California,California,21,California (21%),214469.0,20.9947,#66c2a5,"rgba(102, 194, 165, 0.4)",True
+es,Capa 3: Región actual en EE. UU.,L3:,2,Return to Mexico,Retorno a México,20,Retorno a México (20%),209172.0,20.4762,#e7298a,"rgba(231, 41, 138, 0.4)",True
+es,Capa 3: Región actual en EE. UU.,L3:,3,Southwest,Suroeste,20,Suroeste (20%),202539.0,19.8269,#ffd92f,"rgba(255, 217, 47, 0.4)",True
+es,Capa 3: Región actual en EE. UU.,L3:,4,Southeast,Sureste,11,Sureste (11%),114190.0,11.1782,#a6d854,"rgba(166, 216, 84, 0.4)",True
+es,Capa 3: Región actual en EE. UU.,L3:,5,Northwest,Noroeste,10,Noroeste (10%),100593.0,9.8472,#fc8d62,"rgba(252, 141, 98, 0.4)",True
+es,Capa 3: Región actual en EE. UU.,L3:,6,Midwest,Medio Oeste,9,Medio Oeste (9%),90924.0,8.9007,#8da0cb,"rgba(141, 160, 203, 0.4)",True
+es,Capa 3: Región actual en EE. UU.,L3:,7,East,Este,9,Este (9%),89651.0,8.7761,#e78ac3,"rgba(231, 138, 195, 0.4)",True
