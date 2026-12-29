@@ -1,26 +1,26 @@
-## Para la versión en español 🇲🇽, haga clic [aquí](https://github.com/DanChitwood/plants_land_labor/blob/main/README.md).
+## Para la versión en español 🇲🇽, haga clic [aquí](https://github.com/DanChitwood/plantas_tierra_trabajo/blob/main/README.md).
 
 # The people behind North American agriculture: Mexican and Indigenous contributions to plants, land, and labor   
 
 ## Figure legends   
 
-![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE1/outputs/figures/FIGURE1_ENGLISH.png)   
+![Alt text](https://github.com/DanChitwood/plantas_tierra_trabajo/blob/main/FIGURE1/outputs/figures/FIGURE1_ENGLISH.png)   
 
-**Figure 1: Functional and genetic diversity of maize. Data from CONABIO (2011).** For each degree of latitude and longitude, data is represented as a pie chart showing the proportion of A) primary maize races, B) polyculture or monoculture cropping system, C) if a polyculture system, different plants associated with maize, D) used of maize, and E) different teosinte races. F) A scatter plot showing the precise locations of samples for maize (black) and teosinte (orange).   
+**Figure 1: Functional and genetic diversity of maize. Data from CONABIO (2011).** For each degree of latitude and longitude, data is represented as a pie chart showing the proportion of A) primary maize races, B) polyculture or monoculture cropping system, C) if a polyculture system, different plants associated with maize, D) uses of maize, and E) different teosinte races. F) A scatter plot showing the precise locations of samples for maize (black) and teosinte (orange).   
 
-![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE2/outputs/figures/FIGURE2_ENGLISH.png)    
+![Alt text](https://github.com/DanChitwood/plantas_tierra_trabajo/blob/main/FIGURE2/outputs/figures/FIGURE2_ENGLISH.png)    
 
 **Figure 2: Representation gap between agricultural land ownership and population.** Representation gap for US counties for A) Hispanic, B) Black or African American, C) American Indian or Alaska Native, D) Female, E) White, and F) Male populations. The border of the First Mexican Empire (1821) as described in the Adams-Onís treaty of 1819 is projected on the Hispanic map, the border of the 11 rebelling states of the Confederacy is projected onto the Black or African American map, the borders of Tribal Nations are projected onto the American Indian or Alaska Native map, and all these borders are projected onto the White map. Orange indicates under-representation and blue over-representation as indicated in the legend. Gray indicates omitted data.   
 
-![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE3/outputs/figures/FIGURE3_ENGLISH.png)    
+![Alt text](https://github.com/DanChitwood/plantas_tierra_trabajo/blob/main/FIGURE3/outputs/figures/FIGURE3_ENGLISH.png)    
 
 **Figure 3: Mexican immigration to the United States, 2018 to 2023. Data from National Survey of Demographic Dynamics (ENADID) (INEGI , 2024).** From left to right, layers in a Sankey diagram indicating Mexican state of origin, region of initial arrival in the US, and final region of residence (including return to Mexico) at end of survey period. Labels and percentages are indicated.   
 
-![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE4/outputs/figures/FIGURE4_ENGLISH.png)    
+![Alt text](https://github.com/DanChitwood/plantas_tierra_trabajo/blob/main/FIGURE4/outputs/figures/FIGURE4_ENGLISH.png)    
 
 **Figure 4: Demographics of United States agricultural labor, 2017 to 2022. Data from National Agricultural Workers Survey (NAWS) (U.S. Department of Labor, 2023).** From left to right, layers in a Sankey diagram indicating sex and Indigenous and immigration statuses, nationality, Mexican state of origin (if from Mexico), and location in the US at the time of survey. Labels and percentages are indicated.   
 
-![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE5/outputs/figures/FIGURE5_ENGLISH.png)  
+![Alt text](https://github.com/DanChitwood/plantas_tierra_trabajo/blob/main/FIGURE5/outputs/figures/FIGURE5_ENGLISH.png)  
 
 **Figure 5: Major events in maize trade and immigration between the US and Mexico, 1890 to present.** A) Overall production of maize in millions of tonnes (signed log scale, solid line), overall net export for each country (dotted line), and bilateral net export (dashed line) between the US (lavender) and Mexico (orange). Data is from the Food and Agriculture Organization of the United Nations (FAO) (n.d.). B) Mexican immigration to the US as reported in U.S. Bureau of the Census (1944); pink solid line. Number of Bracero program workers as reported in McElroy & Gavett (1965); purple solid line. Number of issued H2A visas as reported in Bruno (2023); brown solid line. Non-citizen removals (blue), administrative returns (orange), enforced returns (green) and expulsions (red) for all individuals (solid line) and Mexican nationals (dotted line) are reported by Office of Homeland Security Statistics (n.d.). The number of people is shown in log scale. C) The same as the previous panel but with people shown in linear scale. Notable years are indicated: 1929 to 1939, the Great Depression; 1942 to 1964, the Bracero Program; 1952, the creation of H-2 visas through the Immigration and Nationality Act; 1986, the creation of H-2A visas through the Immigration Reform and Control Act; 1994, the start of the North American Free Trade Agreement (NAFTA).    
 

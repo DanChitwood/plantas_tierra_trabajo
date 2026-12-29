@@ -1,32 +1,32 @@
-## For the English version 🇺🇸, click [here](https://github.com/DanChitwood/plants_land_labor/blob/main/README_EN.md).
+## For the English version 🇺🇸, click [here](https://github.com/DanChitwood/plantas_tierra_trabajo/blob/main/README_EN.md).
 
 
 # Las personas detrás de la agricultura de América del Norte: contribuciones mexicanas e indígenas a las plantas, la tierra y el trabajo     
 
 ## Leyendas de las figuras     
 
-![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE1/outputs/figures/FIGURE1_ESPANOL.png)    
+![Alt text](https://github.com/DanChitwood/plantas_tierra_trabajo/blob/main/FIGURE1/outputs/figures/FIGURE1_ESPANOL.png)    
 
 **Figura 1: Diversidad funcional y genética del maíz. Datos de CONABIO (2011).** Para cada grado de latitud y longitud, los datos se representan mediante un gráfico circular que muestra la proporción de A) raza primaria de maíz, B) sistema de cultivo (policultivo o monocultivo), C) en el caso de policultivo, distintas plantas asociadas con el maíz, D) usos del maíz y E) distintas razas de teocintle. F) Un gráfico de dispersión que muestra la ubicación precisa de los registros de maíz (negro) y de teocintle (naranja).     
 
-![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE2/outputs/figures/FIGURE2_ESPANOL.png)     
+![Alt text](https://github.com/DanChitwood/plantas_tierra_trabajo/blob/main/FIGURE2/outputs/figures/FIGURE2_ESPANOL.png)     
 
 **Figura 2: Brecha de representación entre la tenencia de tierras agrícolas y la población.** Brecha de representación en los condados de los Estados Unidos para las poblaciones A) hispana, B) negra o afroamericana, C) indígena americana o nativa de Alaska, D) femenina, E) blanca y F) masculina. El límite del Primer Imperio Mexicano (1821), según lo descrito en el Tratado Adams-Onís de 1819, se proyecta sobre el mapa de la población hispana; el límite de los 11 estados que se rebelaron y formaron la Confederación se proyecta sobre el mapa de la población negra o afroamericana; los límites de las naciones tribales se proyectan sobre el mapa de la población indígena americana o nativa de Alaska; y todos estos límites se proyectan sobre el mapa de la población blanca. El naranja indica subrepresentación y el azul sobrerrepresentación, como se indica en la leyenda. El gris indica datos omitidos.     
 
-![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE3/outputs/figures/FIGURE3_ESPANOL.png)      
+![Alt text](https://github.com/DanChitwood/plantas_tierra_trabajo/blob/main/FIGURE3/outputs/figures/FIGURE3_ESPANOL.png)      
 
 **Figura 3: Inmigración mexicana hacia Estados Unidos, 2018 a 2023. Datos de la Encuesta Nacional de la Dinámica Demográfica (ENADID) (INEGI, 2024).** De izquierda a derecha, las capas de un diagrama de Sankey indican el estado de origen en México, la región de llegada inicial en EE. UU. y la región de residencia final (incluido el retorno a México) al final del período de la encuesta. Se indican etiquetas y porcentajes.     
 
-![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE4/outputs/figures/FIGURE4_ESPANOL.png)      
+![Alt text](https://github.com/DanChitwood/plantas_tierra_trabajo/blob/main/FIGURE4/outputs/figures/FIGURE4_ESPANOL.png)      
 
 **Figura 4: Demografía de la mano de obra agrícola en Estados Unidos, 2017 a 2022. Datos de la Encuesta Nacional de Trabajadores Agrícolas (NAWS) (U.S. Department of Labor, 2023).** De izquierda a derecha, las capas de un diagrama de Sankey indican sexo y condición indígena y migratoria, nacionalidad, estado de origen en México (si proviene de México) y ubicación en EE. UU. al momento de la encuesta. Se indican etiquetas y porcentajes.     
 
-![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE5/outputs/figures/FIGURE5_ESPANOL.png)    
+![Alt text](https://github.com/DanChitwood/plantas_tierra_trabajo/blob/main/FIGURE5/outputs/figures/FIGURE5_ESPANOL.png)    
 
 **​​Figura 5: Eventos principales en el comercio de maíz y la migración entre EE. UU. y México, desde 1890 hasta la actualidad.** A) Producción total de maíz en millones de toneladas (escala log con signo, línea sólida), exportación neta total de cada país (línea punteada) y exportación neta bilateral (línea discontinua) entre EE. UU. (lavanda) y México (naranja). Los datos provienen de la Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO) (s. f.). B) Inmigración mexicana a EE. UU. según lo reportado en U.S. Bureau of the Census (1944); línea sólida rosa. Número de trabajadores del programa Bracero según McElroy y Gavett (1965); línea sólida morada. Número de visas H-2A emitidas según Bruno (2023); línea sólida marrón. Las deportaciones de no ciudadanos (azul), los retornos administrativos (naranja), los retornos forzados (verde) y las expulsiones (rojo), tanto para todas las personas (línea sólida) como para personas de nacionalidad mexicana (línea punteada), son reportadas por la Office of Homeland Security Statistics (s. f.). El número de personas se muestra en escala log. C) Igual que el panel anterior, pero con el número de personas en escala lineal. Se señalan años destacados: 1929 a 1939, la Gran Depresión; 1942 a 1964, el Programa Bracero; 1952, la creación de las visas H-2 mediante la Ley de Inmigración y Nacionalidad; 1986, la creación de las visas H-2A mediante la Ley de Reforma y Control de la Inmigración; 1994, el inicio del Tratado de Libre Comercio de América del Norte (TLCAN).     
 
 
-## Méthodos     
+## Métodos     
 
 ​​*Biodiversidad, sistemas de cultivo y usos del maíz.*     
 
