@@ -1,4 +1,4 @@
-For the English version 🇺🇸, click [here](https://github.com/DanChitwood/plants_land_labor/blob/main/README_EN.md).
+## For the English version 🇺🇸, click [here](https://github.com/DanChitwood/plants_land_labor/blob/main/README_EN.md).
 
 
 # Las personas detrás de la agricultura de América del Norte: contribuciones mexicanas e indígenas a las plantas, la tierra y el trabajo     

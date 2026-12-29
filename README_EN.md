@@ -1,4 +1,4 @@
-Para la versión en español 🇲🇽, haga clic [aquí](https://github.com/DanChitwood/plants_land_labor/blob/main/README.md).
+## Para la versión en español 🇲🇽, haga clic [aquí](https://github.com/DanChitwood/plants_land_labor/blob/main/README.md).
 
 # The people behind North American agriculture: Mexican and Indigenous contributions to plants, land, and labor   
 
