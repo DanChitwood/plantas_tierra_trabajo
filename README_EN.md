@@ -1,20 +1,22 @@
+Para la versión en español 🇲🇽, haga clic [aquí](https://github.com/DanChitwood/plants_land_labor/blob/main/README.md).
+
 # The people behind North American agriculture: Mexican and Indigenous contributions to plants, land, and labor   
 
 ## Figure legends   
 
-![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE1/outputs/figures/FIGURE1_ENGLISH.png). 
+![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE1/outputs/figures/FIGURE1_ENGLISH.png)   
 
 **Figure 1: Functional and genetic diversity of maize. Data from CONABIO (2011).** For each degree of latitude and longitude, data is represented as a pie chart showing the proportion of A) primary maize races, B) polyculture or monoculture cropping system, C) if a polyculture system, different plants associated with maize, D) used of maize, and E) different teosinte races. F) A scatter plot showing the precise locations of samples for maize (black) and teosinte (orange).   
 
-![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE2/outputs/figures/FIGURE2_ENGLISH.png). 
+![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE2/outputs/figures/FIGURE2_ENGLISH.png)    
 
 **Figure 2: Representation gap between agricultural land ownership and population.** Representation gap for US counties for A) Hispanic, B) Black or African American, C) American Indian or Alaska Native, D) Female, E) White, and F) Male populations. The border of the First Mexican Empire (1821) as described in the Adams-Onís treaty of 1819 is projected on the Hispanic map, the border of the 11 rebelling states of the Confederacy is projected onto the Black or African American map, the borders of Tribal Nations are projected onto the American Indian or Alaska Native map, and all these borders are projected onto the White map. Orange indicates under-representation and blue over-representation as indicated in the legend. Gray indicates omitted data.   
 
-![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE3/outputs/figures/FIGURE3_ENGLISH.png). 
+![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE3/outputs/figures/FIGURE3_ENGLISH.png)    
 
 **Figure 3: Mexican immigration to the United States, 2018 to 2023. Data from National Survey of Demographic Dynamics (ENADID) (INEGI , 2024).** From left to right, layers in a Sankey diagram indicating Mexican state of origin, region of initial arrival in the US, and final region of residence (including return to Mexico) at end of survey period. Labels and percentages are indicated.   
 
-![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE4/outputs/figures/FIGURE4_ENGLISH.png). 
+![Alt text](https://github.com/DanChitwood/plants_land_labor/blob/main/FIGURE4/outputs/figures/FIGURE4_ENGLISH.png)    
 
 **Figure 4: Demographics of United States agricultural labor, 2017 to 2022. Data from National Agricultural Workers Survey (NAWS) (U.S. Department of Labor, 2023).** From left to right, layers in a Sankey diagram indicating sex and Indigenous and immigration statuses, nationality, Mexican state of origin (if from Mexico), and location in the US at the time of survey. Labels and percentages are indicated.   
 
